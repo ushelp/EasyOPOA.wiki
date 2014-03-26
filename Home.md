@@ -1,4 +1,4 @@
-Welcome to the EasyOPOA wiki!
+Welcome to the EasyOPOA Framework wiki!
 
 * ### [中文官网](http://www.lightfeel.com/easy/easyopoa/zh-cn/index.jsp)
 

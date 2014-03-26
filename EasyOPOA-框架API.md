@@ -119,11 +119,12 @@ EasyOPOA框架暴漏了12个系统级的全局API。
 > EasyOPOA.Configs.notFound="all";
 > // 获取url值的DOM属性
 > EasyOPOA.Configs.url="href";
-	...
+> ...
 ```
 
 
  - EasyOPOA.cookieLast
+
 ```JS 
  = boolean：true || false
 ```

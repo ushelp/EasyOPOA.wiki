@@ -13,7 +13,7 @@ EasyOPOA框架的API主要分为两类：
 
 -----------------
 
-## 1、OPOA实例（OPOA Instance）定义属性
+### 1、OPOA实例（OPOA Instance）定义属性
  在OPOA程序中，每一个触发的动作都需要对应一个OPOA实例，多个动作可对应同一个OPOA实例。在进行加载时，必须提前创建OPOA实例。
 
 > OPOA实例（OPOA Instance）是Hash动作实例的组成部分之一。定义了当动作执行时，对url请求加载、渲染页面的方式和细节参数。
@@ -21,7 +21,7 @@ EasyOPOA框架的API主要分为两类：
 
 一个OPOA实例对象包含了十一个与Ajax请求和页面渲染相关的属性：`actions`、`show`、`hash`、`url`、`find`、`notfound`、`method`、`prevent`、`actionMaps`、`urlErrors`、`loading`。部分属性具有默认值，可根据需要定义或修改相应属性。如果需要修改OPOA全局默认定义，可参考`EasyOPOA.Configs`参数。
 
-- ### opoa实例默认定义：
+- #### opoa实例默认定义：
 
  ```JS
  var opoa = {
@@ -94,7 +94,7 @@ EasyOPOA框架的API主要分为两类：
 };
  ```
 
-- ### OPOA实例创建示例：
+- #### OPOA实例创建示例：
 
  ```JS
 // opoa实例
@@ -104,7 +104,7 @@ var opoa = {
 };
 ```
 
-## 2. EasyOPOA框架API
+### 2. EasyOPOA框架API
 
 EasyOPOA框架暴漏了12个系统级的全局API。
 
@@ -119,15 +119,14 @@ EasyOPOA框架暴漏了12个系统级的全局API。
 > EasyOPOA.Configs.notFound="all";
 > // 获取url值的DOM属性
 > EasyOPOA.Configs.url="href";
-> ...
-```
+> ```
+
 
 
  - EasyOPOA.cookieLast
-
-```JS 
+ ```JS 
  = boolean：true || false
-```
+ ```
  利用cookie，开启动作定位的记忆功能(依赖jquery.cookie.js和json2.js),能够记录最后访问的动作，实现OPOA动作恢复。
 
  默认值：false。
@@ -135,9 +134,9 @@ EasyOPOA框架暴漏了12个系统级的全局API。
 
 
 - EasyOPOA.start
-```JS 
+ ```JS 
  = function(opoaList, [actionMaps])
-```
+ ```
  核心方法，启动EasyOPOA。
 
  函数可传入两个参数：opoaList（OPOA实体配置集合）、actionMaps（hash动作映射对象列表）。
@@ -183,9 +182,9 @@ EasyOPOA框架暴漏了12个系统级的全局API。
 > ```
 
 - EasyOPOA.notHash
-```JS
+ ```JS
  = function([hash])
-```
+ ```
  如果用户请求的hash未注册不存在时的处理函数（如用户保存的书签已经失效或不存在）。
 
  函数可传入一个参数：用户访问的无效hash名称。
@@ -194,9 +193,9 @@ EasyOPOA框架暴漏了12个系统级的全局API。
 
 
  - EasyOPOA.addActionMap :
-```JS
+ ```JS
   = function(hash, url, opoa)
-```
+ ```
  addActionMap(hash,url,opoa)函数可添加一个新的自定义hash动作映射。
 
  函数可传入三个参数：自定义hash名称、自定义url、自定义opoa实例。
@@ -204,9 +203,9 @@ EasyOPOA框架暴漏了12个系统级的全局API。
 
 
  - EasyOPOA.addActionUrlErrors :
-```JS
+ ```JS
   = function(hash, urlErrorsObject) 
-```
+ ```
  addActionUrlErrors(hash, urlErrorsObject)函数为hash动作定义HTTP代码响应对象。
 
  函数可传入两个参数：hash名称、HTTP代码响应对象。
@@ -223,9 +222,9 @@ EasyOPOA框架暴漏了12个系统级的全局API。
 > ```
 
 - EasyOPOA.addActionLoadings
-```JS
+ ```JS
  = function(hash, loadingObject)
-```
+ ```
  addActionLoadings(hash, loadingObject)函数为hash动作指定loading处理对象。
 
  函数可传入两个参数：hash名称、loading处理对象。
@@ -250,27 +249,27 @@ EasyOPOA框架暴漏了12个系统级的全局API。
 
 
 - EasyOPOA.home
-```JS
+ ```JS
  = function(hash, [postData])
-```
+ ```
  通过hash名称动态加载首页。
 
  函数可传入两个参数：hash名称、提交到服务器的数据postData。
 
 
 - EasyOPOA.homeUrl
-```JS
+ ```JS
  = function(url, opoaInstance, [postData])
-```
+ ```
  通过url动态加载首页。
 
  函数可传入两个参数：url、opoaInstance、提交到服务器的数据postData。
 
 
 - EasyOPOA.homeFun
-```JS
+ ```JS
   = function()
-```
+ ```
  当OPOA没有从Ajax加载首页时，默认显示首页的处理函数。
  主要用于首页为静态内容的场景下，浏览器后退到首页时，首页静态内容无法更新问题。可在此函数中设置静态首页显示的内容。
 
@@ -283,18 +282,18 @@ EasyOPOA框架暴漏了12个系统级的全局API。
 
 
 - EasyOPOA.load
-```JS
+ ```JS
  = function(hash, [postData])
-```
+ ```
  通过hash动作名称，手动进行加载。
 
  函数可传入两个参数：hash名称、提交到服务器的数据postData。
 
 
 - EasyOPOA.noConflict
-```JS
+ ```JS
  = function([deep])
-```
+ ```
  noConflict函数，将变量EasyOPOA和OPOA的控制权让渡给第一个实现它的那个库。
 				
  函数可传入一个参数：deep（为空或false仅释放OPOA命名空间， 为true 将完全释放EasyOPOA和OPOA命名空间）。

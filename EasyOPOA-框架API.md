@@ -1,4 +1,3 @@
-# EasyOPOA 框架API
 
 **EasyOPOA框架秉持Easy的核心思想，为了保证对开发人员的友好，API非常简单，仅暴漏了有限的几个功能性API。**
 

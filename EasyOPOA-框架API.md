@@ -1,4 +1,3 @@
-
 **EasyOPOA框架秉持Easy的核心思想，为了保证对开发人员的友好，API非常简单，仅暴漏了有限的几个功能性API。**
 
 EasyOPOA框架的API主要分为两类：
@@ -110,7 +109,7 @@ var opoa = {
 EasyOPOA框架暴漏了12个系统级的全局API。
 
 
- - ### EasyOPOA.Configs 
+ - EasyOPOA.Configs 
  
  `EasyOPOA.Configs`保存了OPOA实例属性全局的默认值。OPOA实例配置参数的全局默认值，均可以通过`EasyOPOA.Configs`来重新设置。
 
@@ -124,7 +123,7 @@ EasyOPOA框架暴漏了12个系统级的全局API。
 ```
 
 
- - ### EasyOPOA.cookieLast
+ - EasyOPOA.cookieLast
 ```JS 
  = boolean：true || false
 ```
@@ -134,7 +133,7 @@ EasyOPOA框架暴漏了12个系统级的全局API。
 
 
 
-- ### EasyOPOA.start
+- EasyOPOA.start
 ```JS 
  = function(opoaList, [actionMaps])
 ```
@@ -182,7 +181,7 @@ EasyOPOA框架暴漏了12个系统级的全局API。
 > EasyOPOA.start(opoaList,actionMap2);
 > ```
 
-- ### EasyOPOA.notHash
+- EasyOPOA.notHash
 ```JS
  = function([hash])
 ```
@@ -193,7 +192,7 @@ EasyOPOA框架暴漏了12个系统级的全局API。
 
 
 
- - ### EasyOPOA.addActionMap :
+ - EasyOPOA.addActionMap :
 ```JS
   = function(hash, url, opoa)
 ```
@@ -203,7 +202,7 @@ EasyOPOA框架暴漏了12个系统级的全局API。
 
 
 
- - ### EasyOPOA.addActionUrlErrors :
+ - EasyOPOA.addActionUrlErrors :
 ```JS
   = function(hash, urlErrorsObject) 
 ```
@@ -222,7 +221,7 @@ EasyOPOA框架暴漏了12个系统级的全局API。
 > }
 > ```
 
-- ### EasyOPOA.addActionLoadings
+- EasyOPOA.addActionLoadings
 ```JS
  = function(hash, loadingObject)
 ```
@@ -249,7 +248,7 @@ EasyOPOA框架暴漏了12个系统级的全局API。
 > ```
 
 
-- ### EasyOPOA.home
+- EasyOPOA.home
 ```JS
  = function(hash, [postData])
 ```
@@ -258,7 +257,7 @@ EasyOPOA框架暴漏了12个系统级的全局API。
  函数可传入两个参数：hash名称、提交到服务器的数据postData。
 
 
-- ### EasyOPOA.homeUrl
+- EasyOPOA.homeUrl
 ```JS
  = function(url, opoaInstance, [postData])
 ```
@@ -267,7 +266,7 @@ EasyOPOA框架暴漏了12个系统级的全局API。
  函数可传入两个参数：url、opoaInstance、提交到服务器的数据postData。
 
 
-- ### EasyOPOA.homeFun
+- EasyOPOA.homeFun
 ```JS
   = function()
 ```
@@ -282,7 +281,7 @@ EasyOPOA框架暴漏了12个系统级的全局API。
 > ```
 
 
-- ### EasyOPOA.load
+- EasyOPOA.load
 ```JS
  = function(hash, [postData])
 ```
@@ -291,7 +290,7 @@ EasyOPOA框架暴漏了12个系统级的全局API。
  函数可传入两个参数：hash名称、提交到服务器的数据postData。
 
 
-- ### EasyOPOA.noConflict
+- EasyOPOA.noConflict
 ```JS
  = function([deep])
 ```
